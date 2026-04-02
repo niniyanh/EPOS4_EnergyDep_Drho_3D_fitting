@@ -1,0 +1,14 @@
+# compiled files
+*.o
+*.so
+*.a
+*.exe
+levy_proj3D_fit20251124.cc
+.zip
+MergeResults.cc
+README.md
+ReadTable.py
+
+#directories
+*/
+!/configs
